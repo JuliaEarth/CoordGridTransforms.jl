@@ -14,7 +14,7 @@ Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
 
 [compat]
 CoordRefSystems = "0.21"
-DataDeps = "0.7"
+DataDeps = "1.0"
 GeoTIFF = "0.5"
 Interpolations = "0.15, 0.16"
 MappedArrays = "0.4"
